@@ -18,5 +18,6 @@ Another option would be controlling the rotation part of the turret using gestur
 An image of turret is as follows
 
 https://github.com/pratiksha-tigadi/project-management/blob/main/swntry%20turret.jpg
+https://github.com/pratiksha-tigadi/project-management/blob/main/robo.jpg
  
 
