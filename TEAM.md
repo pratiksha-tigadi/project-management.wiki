@@ -14,8 +14,6 @@ Arduino Nano and Sensors(To help control the movement of turret)
 Anything with the given distance to the Rangefinder will help note the position of the object and that can be targeted and can be rotated and aimed using gestures.
 
 An image of turret is as follows
-https://i.pinimg.com/originals/d8/05/bf/d805bf65ca7c15d9e8fa28aa2ebc246b.jpg
-
-
+https://github.com/pratiksha-tigadi/project-management/blob/main/swntry%20turret.jpg
  
 
